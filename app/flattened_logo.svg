@@ -1,0 +1,96 @@
+<svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+<defs>
+                    <!-- Outer badge bevel -->
+                    <radialGradient id="badgeGrad" cx="35%" cy="30%" r="70%">
+                        <stop offset="0%" stop-color="#4a3420"/>
+                        <stop offset="50%" stop-color="#321f10"/>
+                        <stop offset="100%" stop-color="#1a0f06"/>
+                    </radialGradient>
+                    <!-- Rim bevel gradient -->
+                    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#e65c00"/>
+                        <stop offset="30%" stop-color="#d47a2a"/>
+                        <stop offset="70%" stop-color="#4a2406"/>
+                        <stop offset="100%" stop-color="#d47a2a"/>
+                    </linearGradient>
+                    <!-- Fire glow -->
+                    <radialGradient id="fireGrad" cx="50%" cy="100%" r="55%">
+                        <stop offset="0%" stop-color="#ff7a1a" stop-opacity="1"/>
+                        <stop offset="45%" stop-color="#ff5500" stop-opacity="0.7"/>
+                        <stop offset="100%" stop-color="#540a00" stop-opacity="0"/>
+                    </radialGradient>
+                    <!-- Night sky -->
+                    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#1e2236"/>
+                        <stop offset="60%" stop-color="#140f0c"/>
+                        <stop offset="100%" stop-color="#52341a"/>
+                    </linearGradient>
+                    <!-- Mountain gradient -->
+                    <linearGradient id="mtnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#7faa82"/>
+                        <stop offset="100%" stop-color="#3e5642"/>
+                    </linearGradient>
+                    <clipPath id="badgeClip">
+                        <circle cx="80" cy="80" r="68"/>
+                    </clipPath>
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                        <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
+                </defs>
+
+                    <circle id="badge-rim" cx="80" cy="80" r="72" fill="url(#rimGrad)"/>
+                    <circle cx="80" cy="80" r="72" fill="none" stroke="#d47a2a" stroke-width="0.5" stroke-opacity="0.7"/>
+                    <circle id="badge-face" cx="80" cy="80" r="68" fill="url(#badgeGrad)"/>
+                    <rect id="sky-rect" x="12" y="12" width="136" height="136" fill="url(#skyGrad)" clip-path="url(#badgeClip)"/>
+                    <circle id="star1" class="star-elem" cx="42" cy="35" r="1.2" fill="#fff"/>
+                    <circle id="star2" class="star-elem" cx="58" cy="28" r="0.8" fill="#fff"/>
+                    <circle id="star3" class="star-elem" cx="75" cy="24" r="1.4" fill="#fff"/>
+                    <circle id="star4" class="star-elem" cx="95" cy="30" r="0.7" fill="#fff"/>
+                    <circle id="star5" class="star-elem" cx="112" cy="26" r="1.1" fill="#fff"/>
+                    <circle id="star6" class="star-elem" cx="125" cy="38" r="0.9" fill="#fff"/>
+                    <circle id="star7" class="star-elem" cx="32" cy="48" r="0.6" fill="#fff"/>
+                    <circle id="star8" class="star-elem" cx="50" cy="44" r="0.8" fill="#fff"/>
+                    <g id="star-bright" class="star-elem" filter="url(#glow)">
+                        <circle cx="105" cy="22" r="1.5" fill="#fff"/>
+                        <line x1="105" y1="18" x2="105" y2="26" stroke="#fff" stroke-width="0.4" stroke-opacity="0.6"/>
+                        <line x1="101" y1="22" x2="109" y2="22" stroke="#fff" stroke-width="0.4" stroke-opacity="0.6"/>
+                    </g>
+                
+
+                    <rect id="ground-rect" x="12" y="80" width="136" height="48" fill="#0d100c" clip-path="url(#badgeClip)"/>
+                    <polygon id="mtn-back-l" points="20,100 45,65 65,100" fill="#18241a" clip-path="url(#badgeClip)"/>
+                    <polygon id="mtn-back-r" points="100,100 125,60 148,100" fill="#152117" clip-path="url(#badgeClip)"/>
+                    <polygon id="mtn-main" points="80,28 108,80 52,80" fill="url(#mtnGrad)" clip-path="url(#badgeClip)"/>
+                    <polygon id="mtn-snow" points="80,28 88,46 72,46" fill="#e0dacb" clip-path="url(#badgeClip)"/>
+                    <polygon id="mtn-highlight" points="80,28 83,38 78,36" fill="#fff" clip-path="url(#badgeClip)"/>
+                
+
+                    <polygon id="tree-ll" points="28,80 34,62 40,80" fill="#1b321c" clip-path="url(#badgeClip)"/>
+                    <polygon id="tree-lm" points="23,80 30,67 37,80" fill="#122513" clip-path="url(#badgeClip)"/>
+                    <polygon id="tree-lr" points="38,80 44,68 50,80" fill="#1b321c" clip-path="url(#badgeClip)"/>
+                    <polygon id="tree-rl" points="110,80 116,62 122,80" fill="#1b321c" clip-path="url(#badgeClip)"/>
+                    <polygon id="tree-rm" points="120,80 126,67 132,80" fill="#122513" clip-path="url(#badgeClip)"/>
+                    <polygon id="tree-rr" points="103,80 109,68 115,80" fill="#1b321c" clip-path="url(#badgeClip)"/>
+                
+
+                    <rect id="cabin-chimney" x="88" y="78" width="4" height="10" fill="#1c1106" clip-path="url(#badgeClip)"/>
+                    <polygon id="cabin-roof" points="60,90 80,76 100,90" fill="#361f0e" clip-path="url(#badgeClip)"/>
+                    <rect id="cabin-body" x="66" y="90" width="28" height="18" fill="#241708" clip-path="url(#badgeClip)"/>
+                    <rect id="cabin-door" x="76" y="100" width="8" height="8" fill="#542f0c" clip-path="url(#badgeClip)"/>
+                    <rect id="cabin-win-l" x="68" y="93" width="6" height="5" fill="#e65c00" clip-path="url(#badgeClip)"/>
+                    <rect id="cabin-win-r" x="86" y="93" width="6" height="5" fill="#e65c00" clip-path="url(#badgeClip)"/>
+                    
+
+                    <ellipse id="fire-glow-base" cx="80" cy="115" rx="22" ry="8" fill="url(#fireGrad)" clip-path="url(#badgeClip)"/>
+                    <path id="fire-f1" d="M74,115 Q77,105 80,98 Q83,105 86,115" fill="#ff5500" clip-path="url(#badgeClip)"/>
+                    <path id="fire-f2" d="M76,115 Q79,108 80,103 Q81,108 84,115" fill="#ffa200" clip-path="url(#badgeClip)"/>
+                    <path id="fire-f3" d="M72,115 Q75,109 77,106" fill="#ff3300" clip-path="url(#badgeClip)"/>
+                    <path id="fire-f4" d="M83,115 Q85,109 88,106" fill="#ff3300" clip-path="url(#badgeClip)"/>
+                    <ellipse id="fire-reflection" cx="80" cy="112" rx="14" ry="4" fill="#ff5500" clip-path="url(#badgeClip)"/>
+                    
+
+                    <circle cx="80" cy="80" r="78" fill="none" stroke="#d47a2a" stroke-width="1" stroke-opacity="0.2"/>
+                    <path id="rim-highlight" d="M 26,52 A 54,54 0 0 1 134,52" fill="none" stroke="#d47a2a" stroke-width="1.2" clip-path="url(#badgeClip)"/>
+                
+</svg>
