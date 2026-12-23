@@ -1,7 +1,7 @@
 // EyesOfPrep web app (eyesofprep.com/app) - offline copy of the app.
 // A new version installs in the background and WAITS: the app shows "Update now", keeps a backup of the
 // person's data, then tells this worker to take over. Change WEB_BUILD with every upload.
-const WEB_BUILD = 'eop-web-94-2';
+const WEB_BUILD = 'eop-web-94-3';
 const FILES = [
   './', './index.html', './manifest.json', './flattened_logo.svg',
   './icons/icon-48.png', './icons/icon-72.png', './icons/icon-96.png', './icons/icon-144.png', './icons/icon-192.png',
