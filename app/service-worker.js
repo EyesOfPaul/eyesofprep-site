@@ -1,11 +1,11 @@
 // EyesOfPrep web app (eyesofprep.com/app) - offline copy of the app.
 // A new version installs in the background and WAITS: the app shows "Update now", keeps a backup of the
 // person's data, then tells this worker to take over. Change WEB_BUILD with every upload.
-const WEB_BUILD = 'eop-web-94-3';
+const WEB_BUILD = 'eop-web-95-1';
 const FILES = [
   './', './index.html', './manifest.json', './flattened_logo.svg',
   './icons/icon-48.png', './icons/icon-72.png', './icons/icon-96.png', './icons/icon-144.png', './icons/icon-192.png',
-  './icons/icon-256.png', './icons/icon-384.png', './icons/icon-512.png', './icons/icon-maskable-192.png', './icons/icon-maskable-512.png',
+  './icons/icon-256.png', './icons/icon-384.png', './icons/icon-512.png', './icons/icon-maskable-192.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
   './vendor/leaflet.min.js', './vendor/leaflet.min.css', './vendor/jspdf.umd.min.js',
   './img/gm-wood.webp', './img/gm-wood-border.webp', './img/gm-plank.webp', './img/gm-gilt.webp', './img/glass-bg-image.webp', './img/glass-wood-soft.webp'
 ];
