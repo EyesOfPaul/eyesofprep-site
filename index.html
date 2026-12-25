@@ -1,18 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EyesOfPrep – emergency supplies and prepper inventory app</title>
-<meta name="description" content="EyesOfPrep is a free app to log and track your emergency supplies, right in your browser. Snap a photo, let any AI chat read the label, and see how long your food and water will last. Works offline. No account, no ads.">
+<meta name="description" content="EyesOfPrep is a free-to-start app to log and track your emergency supplies, right in your browser. Snap a photo in any AI chat, paste the reply back and see how long your food and water will last. Works offline. No account, no ads.">
 <link rel="canonical" href="https://eyesofprep.com/">
 <link rel="icon" href="icon.png">
+<meta name="theme-color" content="#120b06">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EyesOfPrep">
 <meta property="og:title" content="EyesOfPrep – know what's in your emergency kit">
 <meta property="og:description" content="Log your emergency supplies from a photo. Works offline. No account, no ads. Free to start.">
 <meta property="og:url" content="https://eyesofprep.com/">
-<meta property="og:image" content="https://eyesofprep.com/icon.png">
+<meta property="og:image" content="https://eyesofprep.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EyesOfPrep prepper inventory app – know exactly where you stand">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eyesofprep.com/og-image.jpg">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -56,45 +62,82 @@
   img.icon { width: 112px; height: 112px; border-radius: 50%; box-shadow: 0 0 28px rgba(255,140,30,.45); }
   h1 { color: #ffd36a; font-size: 1.9rem; line-height: 1.2; margin: 18px 0 8px; }
   p.lead { font-size: 1.1rem; margin: 0 0 22px; }
-  ul { text-align: left; padding: 0; margin: 0 0 26px; list-style: none; }
-  li { background: #1e140b; border: 1px solid #3a2a17; border-radius: 12px; padding: 12px 14px; margin: 0 0 10px; }
+  ul { text-align: left; padding: 0; margin: 0 0 12px; list-style: none; }
+  ul.feat > li { background: #1e140b; border: 1px solid #3a2a17; border-radius: 12px; padding: 12px 14px; margin: 0 0 10px; }
+  ol.steps { margin: 8px 0 0; padding-left: 1.4em; }
+  ol.steps li { margin: 2px 0; padding-left: 2px; }
+  .pro { display: inline-block; vertical-align: 2px; margin-left: 6px; padding: 1px 7px; border-radius: 999px; border: 1px solid rgba(255,211,106,.55); background: rgba(255,211,106,.12); color: #ffd36a; font-size: .68rem; font-weight: 700; letter-spacing: .6px; line-height: 1.5; }
+  p.key { text-align: left; font-size: .88rem; opacity: .85; margin: 0 0 6px; }
   a.play { display: block; background: #ffd36a; color: #1a1006; font-weight: 700; font-size: 1.15rem; text-decoration: none; padding: 16px 18px; border-radius: 14px; }
   a.play:active { transform: translateY(1px); }
   p.small { font-size: .88rem; opacity: .8; margin: 14px 0 0; }
-  footer { font-size: .85rem; opacity: .7; margin-top: 34px; }
+  .nw { white-space: nowrap; }
+  img.banner { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #3a2a17; box-shadow: 0 6px 26px rgba(0,0,0,.45); margin: 26px 0 18px; }
+  footer { font-size: .85rem; opacity: .7; margin-top: 34px; line-height: 1.8; }
   footer a { color: #eadcc0; }
+  footer .line { display: block; }
   h2 { color: #f0c05a; font-size: 1.15rem; margin: 30px 0 10px; text-align: left; }
   p.body { text-align: left; margin: 0 0 14px; }
   .tag { color: #b99a6a; font-size: .95rem; margin: 0 0 18px; }
+  .faq { text-align: left; margin: 0 0 6px; }
+  .faq details { background: #1e140b; border: 1px solid #3a2a17; border-radius: 12px; margin: 0 0 10px; }
+  .faq summary { cursor: pointer; padding: 12px 14px; font-weight: 600; color: #eadcc0; list-style: none; position: relative; padding-right: 36px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 14px; top: 9px; color: #ffd36a; font-size: 1.2rem; font-weight: 700; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { margin: 0; padding: 0 14px 12px; opacity: .9; }
+  @media (max-width: 480px) {
+    footer .sep { display: none; }
+    footer .part { display: block; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <img class="icon" alt="EyesOfPrep logo" src="icon.png" width="112" height="112">
+  <picture><source srcset="logo-224.webp" type="image/webp"><img class="icon" alt="EyesOfPrep logo" src="logo-224.png" width="112" height="112"></picture>
   <h1>EyesOfPrep</h1>
   <p class="tag">Emergency supplies and prepper inventory app</p>
-  <p class="lead">Know exactly what you've got before the next earthquake, storm or power cut. Snap a photo, let any AI chat read the label, and EyesOfPrep logs it for you.</p>
+  <p class="lead">Know exactly what you've got before the next earthquake, storm or power cut. Snap a photo in any AI chat, paste its reply back into EyesOfPrep and the item is logged for you.</p>
   <a class="play" href="app/">Open EyesOfPrep – free</a>
-  <p class="small">Works in your browser on Android, iPhone and computers – add it to your home screen and it works offline. Free to start. Pro is a one-time NZ$10 unlock: pay once, no subscription.</p>
+  <p class="small">Works in your browser on Android, iPhone and computers – add it to your home screen and it works offline. Free to start. Pro is a one-time unlock of <span class="nw">NZ$10 (converted at checkout)</span>: pay once, no subscription, with a <span class="nw">7-day</span> money-back guarantee on top of your normal consumer rights.</p>
 
   <h2>What it does</h2>
-  <ul>
-    <li>📸 <strong>AI photo logging:</strong> snap an item in your favourite AI chat app, paste the answer back, and the name, category and details are filled in.</li>
-    <li>🥫 <strong>Reserves:</strong> see how many days of food and water your household has, pets included.</li>
+  <ul class="feat">
+    <li>📸 <strong>AI photo logging:</strong> the app gives you a scan prompt to copy, so the AI knows exactly what to look for.
+      <ol class="steps"><li>Copy the prompt from the Ingest tab.</li><li>Send it with a photo of the item to ChatGPT, Gemini, Claude or any AI chat.</li><li>Paste the AI's reply back into EyesOfPrep – the name, category and details are filled in.</li></ol></li>
+    <li>🥫 <strong>Reserves:</strong> see how many days of food and water your household has, pets included. Plan for 72 hours or 2 weeks free – 3 months to a year with Pro.</li>
     <li>⏰ <strong>Expiry dates:</strong> a "use or replace first" list so nothing goes to waste.</li>
-    <li>💧 <strong>Water &amp; Filtration</strong>, 💊 <strong>Medical</strong> and 🌱 <strong>Seed Vault</strong> categories, with storage spots so you know where everything is.</li>
-    <li>🎒 <strong>Bug-out bags:</strong> pack a bag for each person and check its weight against a safe carry limit.</li>
-    <li>⛽ <strong>Fuel, energy and solar:</strong> bug-out range, power gear and a live solar forecast.</li>
-    <li>🗺️ <strong>Offline maps</strong> with waypoints and a compass.</li>
+    <li>🧰 <strong>Core categories:</strong> Water &amp; Filtration, Medical and Seed Vault, with storage spots so you know where everything is.</li>
+    <li>🎒 <strong>Bug-out bags:</strong> pack a bag for each person and check its weight against a safe carry limit.<span class="pro">PRO</span></li>
+    <li>⛽ <strong>Fuel, energy and solar:</strong> bug-out range, power gear and a live solar forecast.<span class="pro">PRO</span></li>
+    <li>🗺️ <strong>Offline maps:</strong> save your area for no-signal use, drop waypoints and use the compass.<span class="pro">PRO</span></li>
+    <li>📋 <strong>Readiness report and insurance record:</strong> a full readiness check plus a tidy PDF of your gear for insurers.<span class="pro">PRO</span></li>
   </ul>
+  <p class="key"><span class="pro" style="margin-left:0;">PRO</span> part of the one-time Pro unlock. Everything else is free.</p>
 
   <h2>Private and offline</h2>
-  <p class="body">Everything you log stays on your device. No account, no sign-in, no cloud and no ads. Logging, inventory, reserves and saved maps all work with no signal.</p>
+  <p class="body">Everything you log stays on your device. No account, no sign-in, no cloud and no ads. Logging, inventory and reserves all work with no signal – and so do saved maps with Pro.</p>
+
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Is my data safe?</summary><p>Yes. Everything you log stays on your own phone or computer. There's no account and nothing is uploaded, so I never see your list. If you buy Pro, Gumroad handles the payment and sends your licence key.</p></details>
+    <details><summary>What happens if I clear my browser?</summary><p>Your list lives in your browser's storage, so clearing your browsing data for eyesofprep.com (or using a private window) deletes it. Save a backup now and then: Export → Save Backup to File. You can load it again on any device.</p></details>
+    <details><summary>Does it work on iPhone?</summary><p>Yes. Open eyesofprep.com/app in Safari, tap Share, then Add to Home Screen. It opens like an app and works offline.</p></details>
+    <details><summary>Can I use Pro on more than one device?</summary><p>Yes. One licence key unlocks Pro on up to 3 devices (each browser counts as one). Your key is in your purchase email.</p></details>
+    <details><summary>What if Pro isn't for me?</summary><p>There's a 7-day money-back guarantee, on top of your normal consumer rights. And if Pro ever isn't working properly, I'll fix it or refund you, whenever you bought it. Just email hello@eyesofprep.com with your purchase details.</p></details>
+  </div>
 
   <h2>Who makes it</h2>
   <p class="body">EyesOfPrep™ is an independent app made by EyesOfPaul in New Zealand. Available in English, Spanish, French, German, Portuguese and Indonesian.</p>
 
-  <footer>EyesOfPaul, New Zealand · <a href="mailto:hello@eyesofprep.com">hello@eyesofprep.com</a> · <a href="https://eyesofpaul.github.io/gridmatrix-privacy/">Privacy policy</a></footer>
+  <img class="banner" src="banner.jpg" alt="EyesOfPrep app screens: readiness, days of food and water and use-or-replace-first list" width="1024" height="500" loading="lazy">
+  <a class="play" href="app/">Open EyesOfPrep – free</a>
+
+  <footer>
+    <span class="line"><span class="part">EyesOfPaul, New Zealand</span><span class="sep"> · </span><span class="part"><a href="mailto:hello@eyesofprep.com">hello@eyesofprep.com</a></span></span>
+    <span class="line"><a href="https://www.facebook.com/share/19tETqiupb/" rel="noopener" target="_blank">Follow EyesOfPrep on Facebook</a></span>
+    <span class="line"><a href="https://eyesofpaul.github.io/gridmatrix-privacy/">Privacy policy</a></span>
+  </footer>
 </main>
 <script data-goatcounter="https://eyesofprep.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
